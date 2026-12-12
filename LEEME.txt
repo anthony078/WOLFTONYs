@@ -1,0 +1,33 @@
+WOLFTONY — tienda web (97 modelos)
+==================================
+
+ABRIR: extrae el zip y abre index.html. Para publicar, sube TODOS los archivos manteniendo la estructura.
+Lee CAMBIOS.txt para ver qué se corrigió (duplicados, tallas, pasarela de pagos).
+
+ARCHIVOS
+- index.html      Página.
+- styles.css      Diseño (celular y computadora).
+- productos.js    TODO el catálogo: nombre, color, tallas, precio y fotos (imgs). Edítalo aquí.
+- app.js          Filtros, favoritos, ficha, carrito, checkout/pagos y pedido por WhatsApp. CONFIG al inicio.
+- assets/productos/   Fotos de las zapatillas.
+- _respaldo_original/ Archivos de la versión anterior, por si quieres volver.
+
+CONFIGURA ESTO PRIMERO (app.js -> CONFIG)
+1. whatsapp: tu número con código de país, sin "+": "51987654321".
+2. payments: número de Yape/Plin, cuentas bancarias y enlace de pago con tarjeta.
+   (No uses los datos del catálogo Raport: son de tu proveedor.)
+3. shipping: costo de envío por departamento (opcional).
+
+PRECIOS
+Precio de venta = precio del catálogo + S/ 10 (MARKUP en productos.js; vuelve a calcular "price").
+
+FOTOS
+Raport: ya incluidas. Grass 2026: pendientes (g03 ... g51).
+Para agregar una foto de Grass: guarda assets/productos/g03.jpg y en productos.js de ese modelo pon
+  "photo":true,"imgs":["g03"]
+Un modelo con 2 fotos: "imgs":["r06b","r21a"] (la segunda aparece al pasar el mouse y en la ficha).
+Algunos modelos de Grass fusionados (ver CAMBIOS.txt) pueden ser colores distintos: sepáralos al ver sus fotos.
+Las fotos del proveedor traen una marca de agua pequeña (u80soccer.cc) abajo a la derecha.
+
+NOTA SOBRE NOMBRES
+El catálogo Raport no trae nombres de modelo; los nombres y colores se pusieron según cómo se ven. Corrígelos en productos.js.

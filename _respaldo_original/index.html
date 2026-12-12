@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101310">
+<meta name="description" content="WOLFTONY — chimpunes, turf y zapatillas de fútbol. Encuentra tu próximo par y consulta tallas por WhatsApp.">
+<title>WOLFTONY | Juega con instinto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement">ENVÍOS A TODO EL PERÚ <span>•</span> CONSULTA TU TALLA ANTES DE COMPRAR</div>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="WOLFTONY inicio"><span class="brand-mark">W</span><span>WOLF<span class="brand-accent">TONY</span><small>FÚTBOL • EQUIPAMIENTO</small></span></a>
+  <nav class="desktop-nav"><a href="#catalogo">Catálogo</a><a href="#colecciones">Colecciones</a><a href="#beneficios">Por qué WOLFTONY</a></nav>
+  <button class="cart-button" id="open-cart" aria-label="Abrir carrito">CARRITO <span id="cart-count">0</span></button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <p class="eyebrow"><span class="live-dot"></span> TEMPORADA 2026 · NUEVOS MODELOS</p>
+    <h1>JUEGA CON<br><span>INSTINTO.</span></h1>
+    <p class="hero-copy">Tu próximo partido empieza con el par correcto. Elige modelo, talla y pide por WhatsApp.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#catalogo">EXPLORAR CATÁLOGO <span>↗</span></a><a class="text-link" href="#colecciones">Ver colecciones ↓</a></div>
+    <div class="hero-stats"><div><strong id="stat-models">111</strong><span>MODELOS</span></div><i></i><div><strong>36–44</strong><span>TALLAS DISPONIBLES</span></div><i></i><div><strong>PERÚ</strong><span>ENVÍOS NACIONALES</span></div></div>
+  </div>
+  <div class="hero-art" aria-label="Ilustración estilizada de un chimpún">
+    <div class="art-glow"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+    <div class="shoe-illustration"><div class="shoe-upper"></div><div class="shoe-laces"></div><div class="shoe-sole"></div><div class="shoe-studs"><b></b><b></b><b></b><b></b><b></b></div></div>
+    <div class="floating-tag tag-top">WOLF<br><b>MODE</b></div><div class="floating-tag tag-bottom"><span>01 / 26</span><b>GAME<br>READY</b></div>
+    <div class="hero-caption">TRACCIÓN · CONTROL · VELOCIDAD</div>
+  </div>
+</section>
+
+<section class="ticker" aria-label="Características"><div>HECHOS PARA COMPETIR <span>✳</span> TU CANCHA, TUS REGLAS <span>✳</span> ACTITUD WOLF <span>✳</span> HECHOS PARA COMPETIR <span>✳</span> TU CANCHA, TUS REGLAS <span>✳</span></div></section>
+
+<section id="colecciones" class="collections section-wrap">
+  <div class="section-heading"><div><p class="eyebrow">ENCUENTRA TU JUEGO</p><h2>ELIGE TU <span>TERRENO.</span></h2></div><p>Dos colecciones, una sola misión: encontrar el par que va contigo.</p></div>
+  <div class="collection-grid">
+    <button class="collection-card collection-raport" data-collection="raport"><span class="collection-no">01 / RAPORT</span><span class="collection-shape shape-one"></span><span class="collection-bottom"><b>RAPORT</b><small id="count-raport">62 MODELOS</small><span class="round-arrow">↗</span></span></button>
+    <button class="collection-card collection-grass" data-collection="grass"><span class="collection-no">02 / GRASS 2026</span><span class="collection-shape shape-two"></span><span class="collection-bottom"><b>GRASS 2026</b><small id="count-grass">49 MODELOS</small><span class="round-arrow">↗</span></span></button>
+  </div>
+</section>
+
+<section id="catalogo" class="catalog section-wrap">
+  <div class="section-heading catalog-heading"><div><p class="eyebrow">DESCUBRE TU PRÓXIMO PAR</p><h2>CATÁLOGO <span>WOLF.</span></h2></div><div class="catalog-note">Incluye medias antideslizantes de regalo.<br>Envíos a todo el Perú.</div></div>
+  <div class="toolbar">
+    <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Busca Mercurial, Phantom, F50, Predator..." aria-label="Buscar modelo"></label>
+    <div class="filter-row">
+      <select id="collection-filter" aria-label="Filtrar por catálogo"><option value="all">Todos los catálogos</option><option value="raport">Raport</option><option value="grass">Grass 2026</option></select>
+      <select id="size-filter" aria-label="Filtrar por talla"><option value="all">Todas las tallas</option></select>
+      <select id="price-filter" aria-label="Filtrar por precio"><option value="all">Todos los precios</option><option value="low">Hasta S/ 249.90</option><option value="mid">S/ 250–274.90</option><option value="high">S/ 275 o más</option></select>
+      <select id="sort" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="az">Nombre: A–Z</option></select>
+    </div>
+  </div>
+  <div class="filter-chips"><button class="chip active" data-chip="all">Todos</button><button class="chip" data-chip="grass">Grass 2026</button><button class="chip" data-chip="raport">Raport</button><span id="result-count"></span></div>
+  <div id="product-grid" class="product-grid"></div>
+  <div id="empty-state" class="empty-state" hidden><span>⌕</span><h3>No encontramos ese modelo</h3><p>Prueba con otro nombre o cambia los filtros.</p><button class="button button-dark" id="clear-filters">VER TODO EL CATÁLOGO</button></div>
+  <p class="catalog-disclaimer">Las tallas mostradas son las disponibles según nuestro catálogo actual. El stock puede cambiar: confirmaremos tu talla por WhatsApp antes de cerrar el pedido.</p>
+</section>
+
+<section id="beneficios" class="benefits">
+  <div class="section-wrap benefits-inner"><div><p class="eyebrow">NO ES SOLO UN PAR</p><h2>ES TU FORMA<br>DE <span>JUGAR.</span></h2></div>
+    <div class="benefit-list"><article><span class="benefit-icon">↗</span><div><b>Envíos nacionales</b><p>Consulta cobertura, costo y tiempo de entrega para tu ciudad.</p></div></article><article><span class="benefit-icon">◈</span><div><b>Elige con confianza</b><p>Confirma la talla y el tipo de cancha antes de cerrar tu pedido.</p></div></article><article><span class="benefit-icon">✳</span><div><b>Atención directa</b><p>Arma tu pedido y envíanoslo por WhatsApp para confirmar detalles.</p></div></article></div>
+  </div>
+</section>
+<section class="closing-cta section-wrap"><div><p class="eyebrow">¿LISTO PARA LA CANCHA?</p><h2>EL PARTIDO<br><span>TE ESPERA.</span></h2></div><a class="button button-primary" href="#catalogo">ENCUENTRA TU PAR ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">W</span><span>WOLF<span class="brand-accent">TONY</span><small>FÚTBOL • EQUIPAMIENTO</small></span></a><p>Diseñado para los que juegan con actitud.</p><span>© <span id="year"></span> WOLFTONY · PERÚ</span></footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+  <div class="drawer-head"><div><p class="eyebrow">TU SELECCIÓN</p><h2>MI CARRITO <span id="drawer-count">(0)</span></h2></div><button class="close-button" id="close-cart" aria-label="Cerrar carrito">×</button></div>
+  <div id="cart-items" class="cart-items"><div class="cart-empty"><span>＋</span><h3>Tu carrito está vacío</h3><p>Agrega un par y lo preparamos para consultar.</p></div></div>
+  <div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">S/ 0.00</strong></div><p>El costo de envío se confirma según tu ciudad.</p><button class="button button-primary checkout-button" id="checkout">PEDIR POR WHATSAPP ↗</button><button class="clear-cart" id="clear-cart">Vaciar carrito</button></div>
+</aside>
+
+<div class="modal-backdrop" id="product-modal" hidden>
+  <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="close-button modal-close" id="close-modal" aria-label="Cerrar">×</button><div class="modal-visual" id="modal-visual"></div>
+    <div class="modal-details"><p class="eyebrow" id="modal-collection">COLECCIÓN</p><h2 id="modal-title">Modelo</h2><p class="modal-color" id="modal-color"></p><p class="modal-price" id="modal-price"></p><p class="modal-description" id="modal-description"></p>
+      <span class="field-label">ELIGE TU TALLA (EU) <b id="size-selected" class="size-selected"></b></span><div id="size-options" class="size-options"></div><p class="size-hint">Solo se muestran las tallas disponibles de este modelo.</p><button class="button button-primary modal-add" id="modal-add">AGREGAR AL CARRITO +</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="productos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

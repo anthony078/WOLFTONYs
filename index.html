@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101310">
+<meta name="description" content="WOLFTONY — chimpunes, turf y zapatillas de fútbol. Elige tu talla, paga fácil y recibe en todo el Perú.">
+<title>WOLFTONY | Juega con instinto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement"><span>ENVÍOS A TODO EL PERÚ</span><i>•</i><span>MEDIAS ANTIDESLIZANTES DE REGALO</span><i>•</i><span>PAGA CON YAPE, PLIN, TRANSFERENCIA O TARJETA</span></div>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="WOLFTONY inicio"><span class="brand-mark">W</span><span>WOLF<span class="brand-accent">TONY</span><small>FÚTBOL • EQUIPAMIENTO</small></span></a>
+  <nav class="desktop-nav" aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#colecciones">Colecciones</a><a href="#como-comprar">Cómo comprar</a><a href="#preguntas">Preguntas</a></nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="open-search" aria-label="Buscar modelo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button class="icon-btn" id="open-favs" aria-label="Ver favoritos"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.7 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.3 0 5.4 3.1 4.2 6.6-1.7 4.8-9.2 9.4-9.2 9.4Z"/></svg><b class="dot" id="fav-count" hidden>0</b></button>
+    <button class="cart-button" id="open-cart" aria-label="Abrir carrito">CARRITO <span id="cart-count">0</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <p class="eyebrow"><span class="live-dot"></span> TEMPORADA 2026 · NUEVOS MODELOS</p>
+    <h1>JUEGA CON<br><span>INSTINTO.</span></h1>
+    <p class="hero-copy">Elige tu talla, encuentra tu par y paga en minutos. Sin vueltas.</p>
+    <div class="quick-size" aria-label="Busca por talla">
+      <span class="quick-label">¿QUÉ TALLA USAS?</span>
+      <div class="quick-size-row" id="hero-sizes"></div>
+    </div>
+    <div class="hero-actions"><a class="button button-primary" href="#catalogo">EXPLORAR CATÁLOGO <span>↗</span></a><a class="text-link" href="#como-comprar">¿Cómo comprar? ↓</a></div>
+    <div class="hero-stats"><div><strong id="stat-models">97</strong><span>MODELOS</span></div><i></i><div><strong id="stat-sizes">36–44</strong><span>TALLAS</span></div><i></i><div><strong>PERÚ</strong><span>ENVÍOS NACIONALES</span></div></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="art-glow"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+    <div class="hero-card hc-1"><img src="assets/productos/r07a.jpg" alt=""><span>Nike Phantom</span></div>
+    <div class="hero-card hc-2"><img src="assets/productos/r17b.jpg" alt=""><span>Adidas F50</span></div>
+    <div class="hero-card hc-3"><img src="assets/productos/r11b.jpg" alt=""><span>Nike Mercurial</span></div>
+    <div class="floating-tag tag-top">WOLF<br><b>MODE</b></div>
+  </div>
+</section>
+
+<section class="ticker" aria-hidden="true"><div>HECHOS PARA COMPETIR <span>✳</span> TU CANCHA, TUS REGLAS <span>✳</span> ACTITUD WOLF <span>✳</span> HECHOS PARA COMPETIR <span>✳</span> TU CANCHA, TUS REGLAS <span>✳</span> ACTITUD WOLF <span>✳</span></div></section>
+
+<section id="colecciones" class="collections section-wrap">
+  <div class="section-heading reveal"><div><p class="eyebrow">ENCUENTRA TU JUEGO</p><h2>ELIGE TU <span>TERRENO.</span></h2></div><p>Dos colecciones, una sola misión: encontrar el par que va contigo.</p></div>
+  <div class="collection-grid reveal">
+    <button class="collection-card collection-raport" data-collection="raport"><span class="collection-no">01 / RAPORT</span><span class="collection-shape shape-one"></span><span class="collection-bottom"><b>RAPORT</b><small id="count-raport">59 MODELOS</small><span class="round-arrow">↗</span></span></button>
+    <button class="collection-card collection-grass" data-collection="grass"><span class="collection-no">02 / GRASS 2026</span><span class="collection-shape shape-two"></span><span class="collection-bottom"><b>GRASS 2026</b><small id="count-grass">38 MODELOS</small><span class="round-arrow">↗</span></span></button>
+  </div>
+</section>
+
+<section id="catalogo" class="catalog section-wrap">
+  <div class="section-heading catalog-heading reveal"><div><p class="eyebrow">DESCUBRE TU PRÓXIMO PAR</p><h2>CATÁLOGO <span>WOLF.</span></h2></div><div class="catalog-note">Incluye medias antideslizantes de regalo.<br>Envíos a todo el Perú.</div></div>
+
+  <div class="filter-bar" id="filter-bar">
+    <label class="search-box"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="search" type="search" placeholder="Busca Mercurial, Phantom, F50, Predator, color..." aria-label="Buscar modelo" autocomplete="off"><button type="button" id="search-clear" class="search-clear" aria-label="Borrar búsqueda" hidden>×</button></label>
+    <div class="size-filter-wrap">
+      <span class="mini-label">TU TALLA</span>
+      <div class="size-filter" id="size-filter" role="group" aria-label="Filtrar por talla"></div>
+    </div>
+    <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filter-more">MÁS FILTROS <b id="filters-badge" hidden>0</b> <span aria-hidden="true">⌄</span></button>
+    <div class="filter-more" id="filter-more">
+      <div class="filter-group" role="group" aria-label="Colección">
+        <button class="chip active" data-col="all">Todos</button><button class="chip" data-col="raport">Raport</button><button class="chip" data-col="grass">Grass 2026</button>
+      </div>
+      <div class="filter-group" role="group" aria-label="Marca">
+        <button class="chip active" data-brand="all">Todas las marcas</button><button class="chip" data-brand="Nike">Nike</button><button class="chip" data-brand="Adidas">Adidas</button>
+      </div>
+      <div class="filter-group" role="group" aria-label="Tipo">
+        <button class="chip active" data-type="all">Todo tipo</button><button class="chip" data-type="cesped">Césped sintético</button><button class="chip" data-type="sala">Fútbol sala</button>
+      </div>
+      <div class="filter-row">
+        <select id="price-filter" aria-label="Filtrar por precio"><option value="all">Todos los precios</option><option value="low">Hasta S/ 249.90</option><option value="mid">S/ 250–274.90</option><option value="high">S/ 275 o más</option></select>
+        <select id="sort" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="az">Nombre: A–Z</option></select>
+        <label class="switch"><input type="checkbox" id="only-photo"><span></span>Solo con foto</label>
+        <label class="switch"><input type="checkbox" id="only-favs"><span></span>Solo favoritos</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="results-bar"><div class="active-pills" id="active-pills"></div><span id="result-count"></span></div>
+  <div id="product-grid" class="product-grid"></div>
+  <div class="load-more-wrap"><button class="button button-dark" id="load-more" hidden>VER MÁS MODELOS ↓</button></div>
+  <div id="empty-state" class="empty-state" hidden><span>⌕</span><h3>No encontramos ese modelo</h3><p>Prueba con otro nombre, quita algún filtro o escríbenos por WhatsApp y te ayudamos.</p><button class="button button-dark" id="clear-filters">QUITAR TODOS LOS FILTROS</button></div>
+  <p class="catalog-disclaimer">Las tallas mostradas son las disponibles según nuestro catálogo actual (tallas EU). El stock puede cambiar: confirmaremos tu talla antes de cerrar el pedido. Algunos modelos de Grass 2026 aún no tienen foto; los iremos agregando.</p>
+</section>
+
+<section id="como-comprar" class="how section-wrap">
+  <div class="section-heading reveal"><div><p class="eyebrow">COMPRA EN 3 PASOS</p><h2>FÁCIL, <span>RÁPIDO.</span></h2></div><p>Sin crear cuenta. Tu pedido se confirma por WhatsApp.</p></div>
+  <ol class="steps-how reveal">
+    <li><b>1</b><h3>Elige modelo y talla</h3><p>Filtra por tu talla y agrega tu par al carrito.</p></li>
+    <li><b>2</b><h3>Completa y paga</h3><p>Pon tus datos de envío y elige Yape, Plin, transferencia o tarjeta.</p></li>
+    <li><b>3</b><h3>Confirma por WhatsApp</h3><p>Nos envías el pedido y tu comprobante. Coordinamos el envío contigo.</p></li>
+  </ol>
+</section>
+
+<section id="beneficios" class="benefits">
+  <div class="section-wrap benefits-inner"><div class="reveal"><p class="eyebrow">NO ES SOLO UN PAR</p><h2>ES TU FORMA<br>DE <span>JUGAR.</span></h2></div>
+    <div class="benefit-list reveal"><article><span class="benefit-icon">↗</span><div><b>Envíos nacionales</b><p>Consulta cobertura, costo y tiempo de entrega para tu ciudad.</p></div></article><article><span class="benefit-icon">◈</span><div><b>Elige con confianza</b><p>Confirma la talla y el tipo de cancha antes de cerrar tu pedido.</p></div></article><article><span class="benefit-icon">✳</span><div><b>Atención directa</b><p>Arma tu pedido y envíanoslo por WhatsApp para confirmar detalles.</p></div></article></div>
+  </div>
+</section>
+
+<section id="preguntas" class="faq section-wrap">
+  <div class="section-heading reveal"><div><p class="eyebrow">DUDAS FRECUENTES</p><h2>PREGUNTAS <span>CLAVE.</span></h2></div></div>
+  <div class="faq-list reveal">
+    <details><summary>¿Cómo sé si mi talla está disponible?</summary><p>En cada modelo verás todas las tallas; las que no están disponibles aparecen tachadas. Antes de cerrar el pedido confirmamos el stock por WhatsApp.</p></details>
+    <details><summary>¿Cómo puedo pagar?</summary><p>Puedes pagar con Yape, Plin, transferencia o depósito bancario, o con tarjeta cuando el enlace de pago esté activo. Después de pagar, nos envías el comprobante por WhatsApp.</p></details>
+    <details><summary>¿Hacen envíos a mi ciudad?</summary><p>Enviamos a todo el Perú. El costo y el tiempo dependen de tu ciudad y se confirman al hacer el pedido.</p></details>
+    <details><summary>¿Qué incluye mi compra?</summary><p>Tu par de zapatillas y medias antideslizantes de regalo.</p></details>
+  </div>
+</section>
+
+<section class="closing-cta section-wrap"><div><p class="eyebrow">¿LISTO PARA LA CANCHA?</p><h2>EL PARTIDO<br><span>TE ESPERA.</span></h2></div><a class="button button-primary" href="#catalogo">ENCUENTRA TU PAR ↗</a></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#top"><span class="brand-mark">W</span><span>WOLF<span class="brand-accent">TONY</span><small>FÚTBOL • EQUIPAMIENTO</small></span></a><p>Diseñado para los que juegan con actitud.</p><span>© <span id="year"></span> WOLFTONY · PERÚ</span></footer>
+
+<a class="wa-float" id="wa-float" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg></a>
+<button class="mobile-cart-bar" id="mobile-cart-bar" hidden><span><b id="mcb-count">0</b> en tu carrito</span><strong id="mcb-total">S/ 0.00</strong><em>VER CARRITO ↗</em></button>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+  <div class="drawer-head"><div><p class="eyebrow">TU SELECCIÓN</p><h2>MI CARRITO <span id="drawer-count">(0)</span></h2></div><button class="close-button" id="close-cart" aria-label="Cerrar carrito">×</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="subtotal"><span>Subtotal</span><strong id="subtotal">S/ 0.00</strong></div>
+    <p>El costo de envío se calcula en el siguiente paso según tu ciudad.</p>
+    <button class="button button-primary checkout-button" id="checkout">IR A PAGAR →</button>
+    <button class="clear-cart" id="clear-cart">Vaciar carrito</button>
+  </div>
+</aside>
+
+<div class="modal-backdrop" id="product-modal" hidden>
+  <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="close-button modal-close" id="close-modal" aria-label="Cerrar">×</button>
+    <div class="modal-visual-wrap"><div class="modal-visual" id="modal-visual"></div><div class="modal-thumbs" id="modal-thumbs"></div></div>
+    <div class="modal-details">
+      <div class="modal-top"><p class="eyebrow" id="modal-collection">COLECCIÓN</p><div class="modal-tools"><button class="tool-btn" id="modal-fav" aria-pressed="false" aria-label="Guardar en favoritos">♡</button><button class="tool-btn" id="modal-share" aria-label="Copiar enlace">⤴</button></div></div>
+      <h2 id="modal-title">Modelo</h2><p class="modal-color" id="modal-color"></p><p class="modal-price" id="modal-price"></p><p class="modal-description" id="modal-description"></p>
+      <span class="field-label">ELIGE TU TALLA (EU) <b id="size-selected" class="size-selected"></b></span><div id="size-options" class="size-options"></div>
+      <p class="size-hint">Las tallas tachadas no están disponibles. <a id="size-help" href="https://wa.me/" target="_blank" rel="noopener">¿No sabes tu talla? Escríbenos</a></p>
+      <button class="button button-primary modal-add" id="modal-add">AGREGAR AL CARRITO +</button>
+      <button class="button button-dark modal-buy" id="modal-buy">COMPRAR AHORA →</button>
+      <div class="related" id="related" hidden><span class="field-label">TAMBIÉN TE PUEDE GUSTAR</span><div class="related-row" id="related-row"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CHECKOUT / PASARELA DE PAGOS ============ -->
+<div class="checkout-backdrop" id="checkout-modal" hidden>
+  <div class="checkout" role="dialog" aria-modal="true" aria-labelledby="co-title">
+    <header class="co-head">
+      <div><p class="eyebrow">PAGO SEGURO Y SIN CUENTA</p><h2 id="co-title">FINALIZAR PEDIDO</h2></div>
+      <button class="close-button" id="co-close" aria-label="Cerrar">×</button>
+    </header>
+    <ol class="stepper" id="stepper"><li data-s="1"><b>1</b><span>Datos</span></li><li data-s="2"><b>2</b><span>Entrega</span></li><li data-s="3"><b>3</b><span>Pago</span></li><li data-s="4"><b>✓</b><span>Listo</span></li></ol>
+    <div class="co-body">
+      <div class="co-main">
+        <section class="co-step" data-step="1">
+          <h3>¿Quién recibe el pedido?</h3>
+          <div class="field"><label for="f-name">Nombre y apellido</label><input id="f-name" autocomplete="name" placeholder="Ej. Juan Pérez"><small class="err"></small></div>
+          <div class="field"><label for="f-phone">Celular (WhatsApp)</label><input id="f-phone" inputmode="numeric" maxlength="9" autocomplete="tel-national" placeholder="9XXXXXXXX"><small class="err"></small></div>
+          <div class="field"><label for="f-email">Correo <em>(opcional)</em></label><input id="f-email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"><small class="err"></small></div>
+        </section>
+        <section class="co-step" data-step="2" hidden>
+          <h3>¿Cómo quieres recibirlo?</h3>
+          <div class="choice-grid" id="delivery-choices">
+            <label class="choice"><input type="radio" name="delivery" value="domicilio" checked><span><b>Envío a domicilio</b><small>Lo llevamos a tu dirección.</small></span></label>
+            <label class="choice"><input type="radio" name="delivery" value="agencia"><span><b>Recojo en agencia</b><small>Olva, Shalom u otra de tu ciudad.</small></span></label>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="f-dep">Departamento</label><select id="f-dep"></select><small class="err"></small></div>
+            <div class="field"><label for="f-city">Provincia / Distrito</label><input id="f-city" autocomplete="address-level2" placeholder="Ej. Cajamarca"><small class="err"></small></div>
+          </div>
+          <div class="field"><label for="f-addr" id="addr-label">Dirección y referencia</label><input id="f-addr" autocomplete="street-address" placeholder="Calle, número, referencia"><small class="err"></small></div>
+          <div class="field" id="dni-wrap" hidden><label for="f-dni">DNI de quien recoge <em>(lo pide la agencia)</em></label><input id="f-dni" inputmode="numeric" maxlength="8" placeholder="8 dígitos"><small class="err"></small></div>
+          <div class="field"><label for="f-notes">Comentarios <em>(opcional)</em></label><textarea id="f-notes" rows="2" placeholder="Horario de entrega, color alterno, etc."></textarea></div>
+        </section>
+        <section class="co-step" data-step="3" hidden>
+          <h3>Elige cómo pagar</h3>
+          <div class="pay-grid" id="pay-methods"></div>
+          <div class="pay-detail" id="pay-detail"></div>
+        </section>
+        <section class="co-step" data-step="4" hidden>
+          <div class="done">
+            <div class="done-icon">✓</div>
+            <h3>¡Pedido listo, <span id="done-name"></span>!</h3>
+            <p class="done-order">N° de pedido <b id="done-order"></b></p>
+            <p class="done-text" id="done-text"></p>
+            <button class="button button-primary wa-send" id="wa-send">ENVIAR PEDIDO POR WHATSAPP ↗</button>
+            <button class="button button-light" id="copy-summary">COPIAR RESUMEN</button>
+            <button class="clear-cart" id="done-close">Seguir comprando</button>
+          </div>
+        </section>
+        <div class="co-nav" id="co-nav"><button class="button button-light" id="co-back">← ATRÁS</button><button class="button button-primary" id="co-next">CONTINUAR →</button></div>
+      </div>
+      <aside class="co-summary" id="co-summary" aria-label="Resumen del pedido"></aside>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="productos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

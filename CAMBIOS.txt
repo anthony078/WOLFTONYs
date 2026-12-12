@@ -1,0 +1,42 @@
+WOLFTONY — INFORME DE CAMBIOS (v3)
+===================================
+
+1) PRODUCTOS REPETIDOS  (111 -> 97 modelos)
+Comparé las 62 fotos de Raport una por una (lado a lado).
+Fotos repetidas CONFIRMADAS (misma zapatilla, otra toma) -> fusionadas en una sola ficha con 2 fotos:
+  - R-21A = R-06B  (Nike Phantom granate / crema)
+  - R-30A = R-20B  (Nike Mercurial negro / violeta / naranja)
+  - R-30B = R-07A  (Nike Phantom azul / blanco / rosa)
+Grass 2026 (aún SIN fotos, no se pudo comparar por imagen): se unificaron los registros que eran idénticos
+en marca, nombre, colores, tallas y precio. La referencia vieja sigue guardada en "refs":
+  - G-12 -> G-11 | G-18 -> G-17 | G-21,22,23,25,30 -> G-20 | G-39 -> G-24
+  - G-35 -> G-34 | G-38 -> G-36 | G-43 -> G-42
+  => cuando agregues las fotos de Grass, revisa si alguno de esos era realmente otro color y sepáralo.
+Mismo nombre y color pero zapatilla distinta (se mantienen, ahora se diferencian):
+  - R-15A "Azul / Amarillo · sin cordones"  vs  R-17B "· con cordones"
+  - R-14B "Blanco / Rojo · estampado"        vs  R-33A "· liso"
+  - R-11B "Rosa / Blanco"                    vs  R-27B "Rosa degradé / Blanco"
+Nombres corregidos por la foto (tienen la lengüeta del Predator): R-05A, R-05B, R-06A -> "Adidas Predator".
+
+2) TALLAS
+  - Las tallas de cada ficha se ordenan y sin repetir; al fusionar duplicados se unen las tallas.
+  - La ficha ahora muestra el rango completo (38–44) y TACHA las no disponibles (antes solo mostraba las disponibles).
+  - Filtro por talla con botones (también en el inicio: "¿Qué talla usas?").
+  - Etiquetas "ÚLTIMO PAR" (1 talla) y "POCAS TALLAS" (2 tallas).
+  - G-49 (Adidas Predator) trae tallas 36, 37 y 38: parece juvenil; confírmalo.
+  - No tengo el catálogo original del proveedor: las tallas por modelo no se pudieron contrastar contra él.
+
+3) PASARELA DE PAGOS (carrito -> pago -> WhatsApp)
+Checkout de 4 pasos: Datos -> Entrega -> Pago -> Pedido listo. Con validación (celular 9 dígitos, DNI 8 si es agencia),
+resumen del pedido, número de pedido y mensaje completo para WhatsApp.
+Métodos: Yape, Plin, Transferencia/depósito y Tarjeta. Configúralos en app.js -> CONFIG.payments.
+  - Yape/Plin/Transferencia: pon número, titular, QR o cuentas (si lo dejas vacío, se coordina por WhatsApp).
+  - Tarjeta: pega en CONFIG.payments.card.link un enlace de pago de Mercado Pago / Culqi / Izipay / Niubiz.
+    Los datos de tarjeta nunca pasan por tu web. Un cobro automático con tarjeta requiere cuenta del procesador y servidor.
+  - Envío: CONFIG.shipping (precio por departamento, envío gratis desde X monto). Vacío = "se confirma por WhatsApp".
+
+4) DISEÑO Y USO
+  - Inicio con fotos reales, selector rápido de talla, "Cómo comprar" en 3 pasos y preguntas frecuentes.
+  - Catálogo: búsqueda, filtros por colección, marca, tipo, talla, precio, "solo con foto", favoritos (♡), orden, "ver más".
+  - Ficha: galería de fotos, tallas, "Comprar ahora", favorito, copiar enlace (#p-r06b), modelos relacionados.
+  - Carrito lateral, barra de carrito en celular, botón flotante de WhatsApp, filtros plegables en celular.
